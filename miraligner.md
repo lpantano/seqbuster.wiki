@@ -1,4 +1,4 @@
-## Mapping million of reads against miRBase database.(version 18) (MacOSX and Linux) 
+### Mapping million of reads against miRBase database.(version 18) (MacOSX and Linux) 
 
 ----
 
@@ -11,7 +11,7 @@ SeqBuster is a bioinformatic tool for the processing and analysis of small RNAs 
 
 == Download==
 
-[http://code.google.com/p/seqbuster/wiki/Installation See installation guide]
+See **How to start using** page
 
 miRBase v19
 
@@ -24,6 +24,7 @@ If you want to upgrade the files, you can replace them, by files from miRBase re
 hairpin.fa and miRNA.str they can be found at: ftp://mirbase.org/pub/mirbase/CURRENT/
 
 *QUICK START*
+
 `
  java -jar seqbuster/miraligner/miraligner.jar 1 3 3 hsa test/test.fa seqbuster/miraligner/DB 
 `
@@ -69,7 +70,7 @@ Header of the *.mirna.out file:
 	
 	
 	precursor         => cctgtggttagctggttgcatatcc
-        annotated miRNA   =>   TGTGGTTAGCTGGTTGCATAT..
+        annotated miRNA   =>   TGTGGTTAGCTGGTTGCATAT
         sequence add: qTT =>   TGTGGTTAGCTGGTTGCATATTT
 
 </pre>
@@ -77,7 +78,7 @@ Header of the *.mirna.out file:
  * tr5: nucleotides at 5 end different from the annonated sequence in miRBase:
 <pre>
 	precursor 	  => cctgtggttagctggttgcatatcc
-	annotated miRNA   => ..TGTGGTTAGCTGGTTGCATAT
+	annotated miRNA   =>   TGTGGTTAGCTGGTTGCATAT
 	sequence tr5: qCC => CCTGTGGTTAGCTGGTTGCATAT
 	sequence tr5: tTG =>     TGGTTAGCTGGTTGCATAT
 
@@ -87,7 +88,7 @@ Header of the *.mirna.out file:
 <pre>
 
 	precursor         => cctgtggttagctggttgcatatcc
-	annotated miRNA   =>   TGTGGTTAGCTGGTTGCATAT..
+	annotated miRNA   =>   TGTGGTTAGCTGGTTGCATAT
        sequence tr3: qCC =>   TGTGGTTAGCTGGTTGCATATCC
        sequence tr3: tAT =>   TGTGGTTAGCTGGTTGCAT
 
@@ -97,7 +98,7 @@ Header of the *.mirna.out file:
 <pre>
 	
 	precursor         => agcctgtggttagctggttgcatatcc
-	annotated miRNA   => ....TGTGGTTAGCTGGTTGCATAT
+	annotated miRNA   =>     TGTGGTTAGCTGGTTGCATAT
 	s5                => AGCCTGTG
 
 </pre>
@@ -105,7 +106,7 @@ Header of the *.mirna.out file:
 <pre>
 
 	precursor         =>  cctgtggttagctggttgcatatccgc
-	annotated miRNA   =>    TGTGGTTAGCTGGTTGCATAT....
+	annotated miRNA   =>    TGTGGTTAGCTGGTTGCATAT
         s3                =>			 ATATCCGC
 
 </pre>
