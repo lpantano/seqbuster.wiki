@@ -5,7 +5,7 @@ small RNA analysis of deep sequencing data. SeqBuster offers three tools to anal
 * Installation
 * JAVA visual interface version: seqbusterviz & Quick Start
 * adapter removal
-* miRNA annotation using miRBase database
+* [miraligner](miraligner): miRNA annotation using miRBase database
 * multiples R scripts to visualize isomiRs and miRNA abundances in a group of samples (december 2013)
 * seqcluster analyzes the rest of small RNAs and annotate to multiple databases in bed format (november 2013)
 * SeqBuster team updates periodically the tools with more information about how to be used and new applications. If you have any comment please use: [mailing-list](http://groups.google.com/group/seqbuster). Also visit our [blog](http://seqbuster.blogspot.com/) or [facebook](http://www.facebook.com/pages/SeqBuster/111689848901007) or [twitter](http://twitter.com/seqbuster) to be up-to-day of the new information added in the wiki.
