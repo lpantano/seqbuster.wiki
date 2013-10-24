@@ -1,8 +1,8 @@
-#JAVA point & click version
+###JAVA point & click version
 
 =Analyze your small RNA data and don't miss anything=
 
-SepBuster is very focused in isomiRs [http://en.wikipedia.org/wiki/Isomir  read more]
+SepBuster is very focused in isomiRs [read more](http://en.wikipedia.org/wiki/Isomir )
 
 ==Cite==
 
