@@ -17,8 +17,8 @@ Optional packages for secondary structure graphics are recommended (only for the
 
 Download it form svn:
 
-<
+`
 svn checkout http://seqbuster.googlecode.com/svn/trunk/ seqbuster
->
+`
 
 You are ready to use it, just go to the home page and follow instructions
