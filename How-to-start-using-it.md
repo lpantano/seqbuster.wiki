@@ -15,10 +15,10 @@ Optional packages for secondary structure graphics are recommended (only for the
  * ps2pdf: normally installed by default. You need to find the path. In macosx /usr/local/bin/, and in linux /usr/bin/
  * RNAfold: from the [Vienna package](http://www.tbi.univie.ac.at/RNA/) and put the path where the tool is in case seqbuster did not detected at first.
 
-Download it form svn:
+Download it form git:
 
 `
-svn checkout http://seqbuster.googlecode.com/svn/trunk/ seqbuster
+git clone https://github.com/lpantano/seqbuster.git
 `
 
 You are ready to use it, just go to the home page and follow instructions
