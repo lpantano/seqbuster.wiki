@@ -39,7 +39,8 @@ This script will generate: seqs.fa and seqs.ma.
 
 **second step**
 
-You should use a aligner to map seqs.fa to your genome. A possibility is bowtie. From this we need a file in SAM format for the next step.
+You should use an aligner to map seqs.fa to your genome. A possibility is bowtie. 
+From here, we need a file in SAM format for the next step.
 
 **third step**
 
@@ -64,8 +65,8 @@ chr1    source  intergenic      1       11503   .       +       .       .....
 
 **results**
 
-/html/info.html: html table containing the abundance of each cluster in each sample
-/html/clusters/[09].html: html showing information of specific clusters, location on the genome, abundance in all samples, multi-alignment of small RNAs in putative precursor
-/html/annotation.html: html showing a summary of the different type of clusters, annotated with the files used by the user
-clus.parse.txt: text plain file containing all information
+* /html/info.html: html table containing the abundance of each cluster in each sample
+* /html/clusters/[09].html: html showing information of specific clusters, location on the genome, abundance in all samples, multi-alignment of small RNAs in putative precursor
+* /html/annotation.html: html showing a summary of the different type of clusters, annotated with the files used by the user
+* clus.parse.txt: text plain file containing all information
 
