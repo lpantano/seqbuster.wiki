@@ -1,7 +1,10 @@
 ###Adapter recognition and removal from reads (MacOSX and Linux)
 
+***
+Remove 3' adapters from reads
 TGAGGTAGTAGTTTGTAC*ATCTCGTATGCCGTCTTCT* => TGAGGTAGTAGTTTGTAC
 
+***
 ==Cite==
 
 SeqBuster is a bioinformatic tool for the processing and analysis of small RNAs datasets, reveals ubiquitous miRNA modifications in human embryonic cells. Pantano L, Estivill X, Martí E. *Nucleic Acids Res. 2010 Mar;38(5):e34. Epub 2009 Dec 11.*
