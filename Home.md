@@ -2,8 +2,8 @@ Welcome to the seqbuster wiki!
 
 small RNA analysis of deep sequencing data. SeqBuster offers three tools to analyze all your small RNA data coming from Illumina sequencing.
 
-* Installation
-* JAVA visual interface version: seqbusterviz & Quick Start
+* [Installation](wiki/How-to-start-using-it)
+* JAVA visual interface version: [seqbusterviz](wiki/seqbuster-intenface) & [Quick Start](wiki/Quickdemo)
 * [adapter removal](wiki/adrec): remove 3' adapter
 * [miraligner](wiki/miraligner): miRNA annotation using miRBase database
 * multiples R scripts to visualize isomiRs and miRNA abundances in a group of samples (december 2013)
