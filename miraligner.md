@@ -25,18 +25,31 @@ hairpin.fa and miRNA.str they can be found at: ftp://mirbase.org/pub/mirbase/CUR
 
 *QUICK START*
 
-`
- java -jar seqbuster/miraligner/miraligner.jar 1 3 3 hsa test/test.fa seqbuster/miraligner/DB 
-`
+```
+java -jar seqbuster/modules/miraligner/miraligner.jar -h
+
+ java -jar seqbuster/modules/miraligner/miraligner.jar -sub 1 -trim 3 -add 3 -s hsa -i seqbuster/modules/miraligner/test/test.fa -db seqbuster/modules/miraligner/DB  -o seqbuster/modules/miraligner/test/output_file 
+
+```
+Add `-freq` if you have your fasta file with this format and you want a third columns with the frequency (normally value after x)
+
+```
+>seq_1_x4
+CACCGCTGTCGGGGAACCGCGCCAATTT
+```
+Add `-pre` if you want also sequences that map to the precursor but outside the mature miRNA
 
 <a href=http://www.youtube.com/watch?v=D0iNUHVXQps&feature=colike>Vide tutorial</a>
 
-Parameter 1: mismatches allowed (0/1)
-Parameter 2: nucleotides allowed for trimming (max 3)
-Parameter 3: nucleotides allowed for addition (max 3)
-Parameter 4: species (3 letter, human=>hsa)
-Parameter 5:fasta file
-Parameter 6:folder where miRBase files are(one copy at miraligner-1.0/DB folder)
+* Parameter `-sub`: mismatches allowed (0/1)
+* Parameter `-trim`: nucleotides allowed for trimming (max 3)
+* Parameter `-add`: nucleotides allowed for addition (max 3)
+* Parameter `-s`: species (3 letter, human=>hsa)
+* Parameter `-i`: fasta file
+* Parameter `-db`: folder where miRBase files are(one copy at miraligner-1.0/DB folder)
+* Parameter `-o`: prefix for the output files
+* Parameter `-freq`: add frequency of the sequence to the output (just where input is fasta file with name matching this patter: >seq_3_x67)
+* Parameter `-pre`: add sequences mapping to precursors as well
 
 *INPUT FORMAT*
 
