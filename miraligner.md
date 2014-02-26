@@ -1,4 +1,4 @@
-### Mapping million of reads against miRBase database.(version 18) (MacOSX and Linux) 
+### Mapping million of reads against miRBase database.(version 21) (MacOSX and Linux) 
 
 ----
 
