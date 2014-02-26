@@ -2,7 +2,9 @@ Installation
 
 ```
 library(devtools)
-load_all("$PATH2SEQBUSTER/R/isomiR_package/isomiRs")
+library(roxygen2)
+devtools:install_local("$PATH2SEQBUSTER/R/isomiR_package/isomiRs")
+library(isomiRs)
 ```
 
 There is a R scripts and set of example data at folder `$PATH2SEQBUSTER/R/isomiR_package/test`
