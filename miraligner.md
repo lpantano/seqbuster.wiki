@@ -31,7 +31,7 @@ java -jar seqbuster/modules/miraligner/miraligner.jar -h
  java -jar seqbuster/modules/miraligner/miraligner.jar -sub 1 -trim 3 -add 3 -s hsa -i seqbuster/modules/miraligner/test/test.fa -db seqbuster/modules/miraligner/DB  -o seqbuster/modules/miraligner/test/output_file 
 
 ```
-Add `-freq` if you have your fasta file with this format and you want a third columns with the frequency (normally value after x)
+Add `-freq` if you have your fasta file with this format and you want a third column with the frequency (normally value after x character)
 
 ```
 >seq_1_x4
