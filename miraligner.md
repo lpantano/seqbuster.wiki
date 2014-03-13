@@ -9,7 +9,7 @@ SeqBuster is a bioinformatic tool for the processing and analysis of small RNAs 
 
 == Download==
 
-See **How to start using** page
+See [How to start using it](wiki/How-to-start-using-it) page
 
 miRBase v19
 
