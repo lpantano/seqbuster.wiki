@@ -1,8 +1,10 @@
 Dependencies for the *command lines*:
 
- * Bedtools 
+ * [Bedtools ](https://github.com/arq5x/bedtools2)
+ * [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml)
+ * [pybedtools](https://pythonhosted.org/pybedtools/)
 
-Dependencies for the *JAVA interface*:
+Dependencies for the *JAVA interface* (_Deprecated_):
 
 Remember you need to install  [mysql](http://dev.mysql.com/downloads/mysql/) and [R for statistic](http://cran.us.r-project.org/). Also you need the R packages:
 
