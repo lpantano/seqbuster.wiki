@@ -1,6 +1,4 @@
-### Mapping million of reads against miRBase database.(version 21) (MacOSX and Linux) 
-
-----
+Mapping million of reads against miRBase database.(version 21) (MacOSX and Linux) 
 
 * Remove miRNA annotation due to cross-mapping:<font color="red"> We recommend run this script after miraligner tool to avoid miss-annotation</font>
 
