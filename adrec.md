@@ -1,26 +1,17 @@
 ###Adapter recognition and removal from reads (MacOSX and Linux)
 
-***
-Remove 3' adapters from reads
+Remove 3' adapters from Illumina reads
+`
 TGAGGTAGTAGTTTGTAC*ATCTCGTATGCCGTCTTCT* => TGAGGTAGTAGTTTGTAC
-
-***
+`
 ==Cite==
 
 SeqBuster is a bioinformatic tool for the processing and analysis of small RNAs datasets, reveals ubiquitous miRNA modifications in human embryonic cells. Pantano L, Estivill X, Martí E. *Nucleic Acids Res. 2010 Mar;38(5):e34. Epub 2009 Dec 11.*
 
 ==USAGE==
 
-stable version:
-
 `
-java -jar seqbuster/adrec/adrec.jar seqbuster/adrec/test/test.fastq ATCTCGTATGCCGTCTTCTGCTTG 1 8 0.3
-`
-
-or dev version:
-
-`
-java -jar seqbuster/adrec/adrec.jar seqbuster/adrec/test/test.fastq ATCTCGTATGCCGTCTTCTGCTTG 1 8 0.3 15 40
+java -jar seqbuster/adrec/adrec.jar -i seqbuster/adrec/test/test.fastq -a ATCTCGTATGCCGTCTTCTGCTTG -m 1 -l 8 -c 0.3 -s 15 -e 40 -o seqbuster/adrec/test/test
 `
 
 <a href="http://www.youtube.com/watch?v=0qGyAoG298M">Vide tutorial</a>
@@ -28,13 +19,13 @@ java -jar seqbuster/adrec/adrec.jar seqbuster/adrec/test/test.fastq ATCTCGTATGCC
 
 ==MANUAL==
 
- * Parameter 1= fasta/fastq file
- * Parameter 2=adapter
- * Parameter 3=number of mismatches allowed at the adapter
- * Parameter 4=length of adapter recognized
- * Parameter 5=complexity ratio
- * Parameter 6=minimum size sequence accepted (only dev version)
- * Parameter 7=maximum size sequence accepted (only dev version)
+ * Parameter `i` fasta/fastq file
+ * Parameter `a` adapter
+ * Parameter `m` number of mismatches allowed at the adapter
+ * Parameter `l` length of adapter recognized
+ * Parameter `c` complexity ratio
+ * Parameter `s` minimum size sequence accepted (only dev version)
+ * Parameter `e` maximum size sequence accepted (only dev version)
 
 ==OUTPUT==
 
@@ -56,7 +47,7 @@ Process finished at: Wed May 18 16:35:15 CEST 2011
 
 </pre>
 
-==FILES CREATED==
+==OUTPUTS==
 You have examples inside the test folder:
 
  * namefile.ad= sequences were adapter has been detected
