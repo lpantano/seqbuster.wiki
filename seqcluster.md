@@ -1,13 +1,10 @@
-## clustering of small RNA sequences
+clustering of small RNA sequences
 
-***
 seqcluster generates a list of clusters of small RNA sequences, where they map on the genome, and the abundance in all the sample of the project
 
-
-***
 ### quick start
 
-**first step**
+_FIRST STEP_
 
 `python prepare.data.py -c file_w_samples -o directory_for_output`
 
@@ -37,21 +34,23 @@ This script will generate: seqs.fa and seqs.ma.
 * seqs.fa: have unique sequences and unique ids
 * seqs.ma: is the abundance matrix of all unique sequences in all samples
 
-**second step**
+_SECOND STEP_
 
 You should use an aligner to map seqs.fa to your genome. A possibility is bowtie. 
 From here, we need a file in SAM format for the next step.
 
-**third step**
+_THIRD STEP_
 
 `python make.cluster.py -a seqs.sam -m seqs.fa -b  ANN_FILE1,ANN_FILE2,... -i hg.19.fa -o results`
 
-* -a is the SAM file generated after mapped with your tool, which input has been seqs.fa
-* -m the previous seqs.fa
-* -b annotation files in bed format (see below examples)
-* -g annotation files in gtf format (see below examples)
-* -i genome fasta file used in the mapping step
-* -o output folder
+* `-a` is the SAM file generated after mapped with your tool, which input has been seqs.fa
+* `-m` the previous seqs.fa
+* `-b` annotation files in bed format (see below examples)
+* `-g` annotation files in gtf format (see below examples)
+* `-i` genome fasta file used in the mapping step
+* `-o` output folder
+* `-d` create debug logging
+* `-s` ignore construction of putative precursor 
 
 Example of a bed file for annotation (the fourth column should be the name of the feature): 
 <pre>
@@ -63,7 +62,7 @@ Example of a gtf file for annotation (the third column should be the name of the
 chr1    source  intergenic      1       11503   .       +       .       .....
 </pre>
 
-**results**
+_OUTPUTS_
 
 * /html/info.html: html table containing the abundance of each cluster in each sample
 * /html/clusters/[09].html: html showing information of specific clusters, location on the genome, abundance in all samples, multi-alignment of small RNAs in putative precursor
