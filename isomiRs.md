@@ -3,7 +3,7 @@ Installation
 ```
 library(devtools)
 library(roxygen2)
-devtools:install_local("$PATH2SEQBUSTER/R/isomiR_package/isomiRs")
+devtools::install_local("$PATH2SEQBUSTER/R/isomiR_package/isomiRs")
 library(isomiRs)
 ```
 
@@ -26,7 +26,7 @@ d<-data.frame(condition=c("p","p","c","c"))
 row.names(d)<-paste(d[,1],1:2,sep="")
 
 #create isomiR S4 object 
-obj<-loadIso2(files,d,skip=0,header=T)
+obj<-loadIso(files,d,skip=0,header=T)
 ```
 
 plot isomiRs distributions among samples
@@ -47,5 +47,5 @@ plotMA(dds)
 
 access count data from dss object
 ```
-table<-counts(dss)
+table<-makeCounts(obj)
 ```
