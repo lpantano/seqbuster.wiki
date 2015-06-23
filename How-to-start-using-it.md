@@ -1,3 +1,5 @@
+**Only needs this dependency for the visual interface tool (which is deprecated). For the command line version you can go directly to miraligner and adrec tools.**
+
 Dependencies for the *command lines*:
 
  * [Bedtools ](https://github.com/arq5x/bedtools2)
