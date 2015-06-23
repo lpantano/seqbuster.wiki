@@ -1,4 +1,7 @@
-clustering of small RNA sequences
+
+Please visit: http://github.com/lpantano/seqcluster for the new version
+
+### clustering of small RNA sequences
 
 seqcluster generates a list of clusters of small RNA sequences, where they map on the genome, and the abundance in all the sample of the project
 
