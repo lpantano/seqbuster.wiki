@@ -1,3 +1,5 @@
+**Note:All the below doc is updated and only are here for historical reason. Ignore this section**
+
 
 Please visit: http://github.com/lpantano/seqcluster for the new version
 
