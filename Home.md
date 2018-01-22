@@ -1,3 +1,6 @@
+**Note:All the below doc is updated and only are here for historical reason. Ignore this section. Go to the main [README](github.com/lpantano/seqbuster) for the current working tool**
+
+
 Welcome to the seqbuster wiki!
 
 small RNA analysis of deep sequencing data. SeqBuster offers three tools to analyze all your small RNA data coming from Illumina sequencing.
