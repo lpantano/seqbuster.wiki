@@ -1,3 +1,6 @@
+**Note:All the below doc is updated and only are here for historical reason. Ignore this section. Go to the main [README](github.com/lpantano/seqbuster) for the current working tool**
+
+
 **Only needs this dependency for the visual interface tool (which is deprecated). For the command line version you can go directly to miraligner and adrec tools.**
 
 Dependencies for the *command lines*:
