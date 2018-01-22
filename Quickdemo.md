@@ -1,3 +1,6 @@
+**Note:All the below doc is updated and only are here for historical reason. Ignore this section. Go to the main [README](github.com/lpantano/seqbuster) for the current working tool**
+
+
 ###quick guide to start using the JAVA interface
 
 A complete demo for using SeqBuster to detect non-miRNA small RNAs.
